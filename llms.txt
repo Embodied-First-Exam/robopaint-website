@@ -1,0 +1,11 @@
+# RoboPaint
+
+> RoboPaint: 43 works of calligraphy, lettering and painting that a code agent must make with a simulated robot arm and a brush, judged on the picture and on the hand.
+
+Site: https://robopaint.embodied-first-exam.ai/
+Part of the Embodied First Exam: https://www.embodied-first-exam.ai/
+
+## Pages
+
+- [RoboPaint · Brushwork for code agents](https://robopaint.embodied-first-exam.ai/): RoboPaint: 43 works of calligraphy, lettering and painting that a code agent must make with a simulated robot arm and a brush, judged on the picture and on the hand.
+- [Every work and result as plain text](https://robopaint.embodied-first-exam.ai/llms-full.txt)

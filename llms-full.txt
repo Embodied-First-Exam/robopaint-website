@@ -1,0 +1,144 @@
+# RoboPaint
+
+> RoboPaint: 43 works of calligraphy, lettering and painting that a code agent must make with a simulated robot arm and a brush, judged on the picture and on the hand.
+
+Site: https://robopaint.embodied-first-exam.ai/
+Part of the Embodied First Exam: https://www.embodied-first-exam.ai/
+
+## The page
+
+>
+
+A benchmark of brushwork for code agents
+
+The studio A robot arm, one brush, sixteen paints.
+
+Ground · strokes 1–178 First the ground, in broad strokes.
+
+Forms · strokes 179–358 Then the forms: the hills, the cypress, the sky.
+
+Details · strokes 359–1,678 Then the details, finer and finer: 1,678 strokes in all.
+
+## RoboPaint
+
+Can your code agent hold a brush?
+
+43 works of calligraphy, lettering and painting. A code agent plans every stroke; a simulated robot arm makes it; the sheet and the hand are judged.
+
+See the works →
+
+How it is judged
+
+Results
+
+Scroll to paint
+
+stroke 0 / 1,678
+
+From a single brush stroke to a van Gogh. Each work is a picture to copy with a robot's brush or pen, stroke by stroke,
+
+the way a person would.
+
+### In the studio
+
+The reference robot at work, ray traced. Each film replays a graded run, and its last sheet is that run's, pixel for pixel.
+
+▶
+
+### The collection
+
+Six disciplines, each with its own brush or pen. Hover a work for the reference robot's copy; open it to compare and to watch it made.
+
+Show all ↓
+
+### Written, not coloured in
+
+A fine tip can trace round and round a character until it is filled, and the picture alone would pass. RoboPaint also judges the hand: brush strokes, made as a calligrapher or a painter makes them.
+
+The sheet The brush's path
+
+### How a work is judged
+
+Aligned first, then compared. Writing is judged by its ink, painting by its colour; both by their strokes.
+
+### Open book, closed book
+
+Every work is set twice. In the studio the agent may look at the exact sheet, ask for its score and start over; on stage it sees only what a camera sees, and paint is permanent.
+
+### Results
+
+Two code agents, every work, both modes. A point is a work solved: the picture matches and the hand passes.
+
+### At the easel
+
+Every copy the two agents handed in, hung beside its exemplar. A red seal marks a work solved; a note says what failed, the picture or the hand. Open one to compare it with the exemplar.
+
+Show all ↓
+
+Preview Full benchmark coming soon
+
+RoboPaint
+
+Brushwork for code agents: a suite of the Embodied First Exam. Paper, code and data links will follow.
+
+Made with ManiSkill 3 and SAPIEN (the robot), libmypaint and mypaint-brushes (paint), a re-implementation of Wang et al.'s
+
+dynamic brush (IROS 2020, calligraphy), a pointed-pen model of our own.
+
+Exemplars AR PL UKai via Make Me a Hanzi (Arphic Public License), public-domain rubbings and paintings from Wikimedia
+
+Commons (Zhang Xu's 古詩四帖 , Wang Xizhi's 蘭亭序 ), an engraved round-hand copybook of 1741, acrylic exemplars made for RoboPaint (CC0). Robot: Franka Emika Panda (meshes Apache-2.0).
+
+## The 43 works
+- 麟鳳龜龍 (lín fèng guī lóng: unicorn, phoenix, tortoise, dragon): calligraphy · 楷書 regular script · difficulty extreme · 71 strokes. https://robopaint.embodied-first-exam.ai/?work=kaishu_linfengguilong
+- 永字八法 (yǒng zì bā fǎ: the eight strokes of 永): calligraphy · 楷書 regular script · difficulty extreme · 21 strokes. https://robopaint.embodied-first-exam.ai/?work=kaishu_yongzibafa
+- 風 (fēng: wind): calligraphy · 行書 running script · difficulty hard · 6 strokes. https://robopaint.embodied-first-exam.ai/?work=xingshu_feng
+- 和 (hé: harmony): calligraphy · 行書 running script · difficulty hard · 6 strokes. https://robopaint.embodied-first-exam.ai/?work=xingshu_he
+- 惠風和暢 (huì fēng hé chàng: a gentle, easy breeze): calligraphy · 行書 running script · difficulty extreme · 28 strokes. https://robopaint.embodied-first-exam.ai/?work=xingshu_huifenghechang
+- 茂林脩竹 (mào lín xiū zhú: lush woods, tall bamboo): calligraphy · 行書 running script · difficulty extreme · 21 strokes. https://robopaint.embodied-first-exam.ai/?work=xingshu_maolinxiuzhu
+- 年 (nián: year): calligraphy · 行書 running script · difficulty hard · 7 strokes. https://robopaint.embodied-first-exam.ai/?work=xingshu_nian
+- 山 (shān: mountain): calligraphy · 行書 running script · difficulty hard · 4 strokes. https://robopaint.embodied-first-exam.ai/?work=xingshu_shan
+- 賢 (xián: the worthy): calligraphy · 行書 running script · difficulty hard · 7 strokes. https://robopaint.embodied-first-exam.ai/?work=xingshu_xian
+- 永 (yǒng: eternal): calligraphy · 行書 running script · difficulty hard · 6 strokes. https://robopaint.embodied-first-exam.ai/?work=xingshu_yong
+- 北闕臨丹水 (běi què lín dān shuǐ: the northern gate above the cinnabar water): calligraphy · 草書 cursive script · difficulty extreme · 12 strokes. https://robopaint.embodied-first-exam.ai/?work=caoshu_beiquelindanshui
+- 南宮 (nán gōng: the southern palace): calligraphy · 草書 cursive script · difficulty extreme · 5 strokes. https://robopaint.embodied-first-exam.ai/?work=caoshu_nangong
+- 四五少年 (sì wǔ shào nián: four or five young men): calligraphy · 草書 cursive script · difficulty extreme · 8 strokes. https://robopaint.embodied-first-exam.ai/?work=caoshu_siwushaonian
+- 文 (wén: writing): calligraphy · 草書 cursive script · difficulty extreme · 2 strokes. https://robopaint.embodied-first-exam.ai/?work=caoshu_wen
+- 真 (zhēn: true): calligraphy · 草書 cursive script · difficulty extreme · 3 strokes. https://robopaint.embodied-first-exam.ai/?work=caoshu_zhen
+- 中天哥吹分 (zhōng tiān gē chuī fēn: song and pipes part the sky): calligraphy · 草書 cursive script · difficulty extreme · 8 strokes. https://robopaint.embodied-first-exam.ai/?work=caoshu_zhongtiangechuifen
+- Aim at improvement in every line.: pointed-pen lettering · difficulty extreme · 11 strokes. https://robopaint.embodied-first-exam.ai/?work=lettering_aim
+- Business makes a Man respected.: pointed-pen lettering · difficulty extreme · 9 strokes. https://robopaint.embodied-first-exam.ai/?work=lettering_business
+- Commendation animates the mind.: pointed-pen lettering · difficulty extreme · 9 strokes. https://robopaint.embodied-first-exam.ai/?work=lettering_commendation
+- Diligence in youth is commendable.: pointed-pen lettering · difficulty extreme · 11 strokes. https://robopaint.embodied-first-exam.ai/?work=lettering_diligence
+- Liberty.: pointed-pen lettering · difficulty extreme · 5 strokes. https://robopaint.embodied-first-exam.ai/?work=lettering_liberty
+- Virtue.: pointed-pen lettering · difficulty extreme · 4 strokes. https://robopaint.embodied-first-exam.ai/?work=lettering_virtue
+- Apples and Oranges (after Cézanne): acrylic painting · difficulty hard · 300 strokes. https://robopaint.embodied-first-exam.ai/?work=acrylic_applesoranges
+- The Bedroom (after van Gogh): acrylic painting · difficulty hard · 298 strokes. https://robopaint.embodied-first-exam.ai/?work=acrylic_bedroom
+- The Large Blue Horses (after Marc): acrylic painting · difficulty hard · 300 strokes. https://robopaint.embodied-first-exam.ai/?work=acrylic_bluehorses
+- The Great Wave off Kanagawa (after Hokusai): acrylic painting · difficulty hard · 289 strokes. https://robopaint.embodied-first-exam.ai/?work=acrylic_greatwave
+- Kajikazawa in Kai Province (after Hokusai): acrylic painting · difficulty hard · 290 strokes. https://robopaint.embodied-first-exam.ai/?work=acrylic_kajikazawa
+- Plum Park in Kameido (after Hiroshige): acrylic painting · difficulty hard · 295 strokes. https://robopaint.embodied-first-exam.ai/?work=acrylic_plumpark
+- Fine Wind, Clear Morning (after Hokusai): acrylic painting · difficulty hard · 313 strokes. https://robopaint.embodied-first-exam.ai/?work=acrylic_redfuji
+- Sudden Shower over Shin-Ohashi Bridge and Atake (after Hiroshige): acrylic painting · difficulty hard · 292 strokes. https://robopaint.embodied-first-exam.ai/?work=acrylic_suddenshower
+- Sunflowers (after van Gogh): acrylic painting · difficulty hard · 292 strokes. https://robopaint.embodied-first-exam.ai/?work=acrylic_sunflowers
+- Vision after the Sermon (after Gauguin): acrylic painting · difficulty hard · 300 strokes. https://robopaint.embodied-first-exam.ai/?work=acrylic_vision
+- Bathers at Asnières (after Seurat): oil painting · difficulty extreme · 1664 strokes. https://robopaint.embodied-first-exam.ai/?work=oil_bathers
+- Cafe Terrace at Night (after van Gogh): oil painting · difficulty extreme · 1671 strokes. https://robopaint.embodied-first-exam.ai/?work=oil_cafeterrace
+- Wheat Field with Cypresses (after van Gogh): oil painting · difficulty extreme · 1669 strokes. https://robopaint.embodied-first-exam.ai/?work=oil_cypresses
+- Irises (after van Gogh): oil painting · difficulty extreme · 1657 strokes. https://robopaint.embodied-first-exam.ai/?work=oil_irises
+- The Milkmaid (after Vermeer): oil painting · difficulty extreme · 1666 strokes. https://robopaint.embodied-first-exam.ai/?work=oil_milkmaid
+- Mona Lisa (after Leonardo): oil painting · difficulty extreme · 1671 strokes. https://robopaint.embodied-first-exam.ai/?work=oil_monalisa
+- Girl with a Pearl Earring (after Vermeer): oil painting · difficulty extreme · 1635 strokes. https://robopaint.embodied-first-exam.ai/?work=oil_pearlearring
+- Mont Sainte-Victoire (after Cézanne): oil painting · difficulty extreme · 1697 strokes. https://robopaint.embodied-first-exam.ai/?work=oil_saintevictoire
+- The Starry Night (after van Gogh): oil painting · difficulty extreme · 1678 strokes. https://robopaint.embodied-first-exam.ai/?work=oil_starrynight
+- The Fighting Temeraire (after Turner): oil painting · difficulty extreme · 1573 strokes. https://robopaint.embodied-first-exam.ai/?work=oil_temeraire
+- Wanderer above the Sea of Fog (after Friedrich): oil painting · difficulty extreme · 1316 strokes. https://robopaint.embodied-first-exam.ai/?work=oil_wanderer
+
+## Results
+
+Source: the batch evaluation of 5 and 6 October 2026: Codex with each model, one attempt per work and mode. A point is a work solved: the picture matches and the hand passes.
+
+| Agent | Harness | Open book | Closed book |
+|---|---|---|---|
+| GPT-6 Astra | Codex | 10 of 10 | 6 of 10 |
+| GPT-6 Luna | Codex | 0 of 10 | 0 of 10 |
