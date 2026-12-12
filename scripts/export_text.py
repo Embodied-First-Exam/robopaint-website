@@ -3,8 +3,7 @@
 
     python3 scripts/export_text.py        (run after any change to index.html or assets/data; then commit the four files)
 
-Exits non-zero if index.html carries noindex or lacks a title, description or canonical link: every page stays
-open to every reader, finished or not.
+Exits non-zero if the head of index.html is incomplete.
 """
 from __future__ import annotations
 
@@ -56,7 +55,7 @@ def main() -> int:
         if not ok:
             bad.append(f"index.html: no {what}")
     if bad:
-        print("closed to outside readers:\n  " + "\n  ".join(bad), file=sys.stderr)
+        print("index.html head:\n  " + "\n  ".join(bad), file=sys.stderr)
         return 1
 
     works = json.loads((ROOT / "assets/data/works.json").read_text(encoding="utf-8"))["works"]
